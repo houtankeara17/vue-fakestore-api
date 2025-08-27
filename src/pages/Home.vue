@@ -7,9 +7,9 @@
 </template>
 
 <script>
-import ProductsTable from "../components/ProductsTable.vue";
-import UsersTable from "../components/UsersTable.vue";
-import CategoriesTable from "../components/CategoriesTable.vue";
+import ProductsTable from "./ProductsTable.vue";
+import UsersTable from "./UsersTable.vue";
+import CategoriesTable from "./CategoriesTable.vue";
 
 export default {
   components: { ProductsTable, UsersTable, CategoriesTable },
